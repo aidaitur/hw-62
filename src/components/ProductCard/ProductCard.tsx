@@ -13,8 +13,8 @@ const ProductCard: React.FC<Props> = ({ product }) => {
         <div className="card h-100 shadow-sm">
             <img
                 src={product.image}
-                className="card-img-top"
                 alt={product.title}
+                className="card-img-top product-image"
             />
 
             <div className="card-body d-flex flex-column">
